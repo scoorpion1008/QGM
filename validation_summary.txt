@@ -613,17 +613,7 @@ KEY FINDINGS:
 ✓ HSP70 quality control predicts refolding vs degradation
 ✓ PTSN transformation identifies repurposing potential
 ✓ Aβ acceleration quantifies Alzheimer's progression (pH-dependent)
-
-
-(.venv) C:\Users\BASHMASTER\Projects\Consciousness Engine>"c:/Users/BASHMASTER/Projects/Consciousness Engine/.venv/Scripts/python.exe" "c:/Users/BASHMASTER/Projects/Consciousness Engine/csi_signal_processor_demo.py"
-Traceback (most recent call last):
-  File "c:\Users\BASHMASTER\Projects\Consciousness Engine\csi_signal_processor_demo.py", line 7, in <module>
-    from src.engine.csi_signal_processor import (
-  File "c:\Users\BASHMASTER\Projects\Consciousness Engine\src\engine\csi_signal_processor.py", line 9, in <module>
-    from quantum_genome_map import QuantumGenomeMapper
-ModuleNotFoundError: No module named 'quantum_genome_map'
-
-(.venv) C:\Users\BASHMASTER\Projects\Consciousness Engine>"c:/Users/BASHMASTER/Projects/Consciousness Engine/.venv/Scripts/python.exe" "c:/Users/BASHMASTER/Projects/Consciousness Engine/fidelity_comparison_transparency.py"
+ Engine\csi_signal_processor_demo.py",
 
 ================================================================================
 FIDELITY COMPARISON TRANSPARENCY DEMONSTRATION
